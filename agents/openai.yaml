@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thermal Guard"
+  short_description: "Read and monitor Apple Silicon temperatures"
+  default_prompt: "Use $thermal-guard to check the Mac thermal state before and during a long-running local command."
